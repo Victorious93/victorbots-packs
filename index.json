@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "qa-auditor-starter",
+      "name": "QA Auditor (starter)",
+      "version": "1.0.0",
+      "description": "The built-in QA Auditor starter bot, shipped as a sample pack.",
+      "author": "Victorious93",
+      "license": "MIT",
+      "minAppVersion": "0.2.0",
+      "path": "packs/qa-auditor-starter/",
+      "sha256": "ad0c5d8eb15084af2528fe699bd3896dd86b93f15ca44051fdf613bf5b652855",
+      "files": [
+        { "path": "pack.json", "sha256": "ad0c5d8eb15084af2528fe699bd3896dd86b93f15ca44051fdf613bf5b652855" }
+      ]
+    }
+  ]
+}
