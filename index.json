@@ -4,153 +4,189 @@
     {
       "id": "qa-auditor-starter",
       "name": "QA Auditor (starter)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "The built-in QA Auditor starter bot, shipped as a sample pack.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/qa-auditor-starter/",
-      "sha256": "ad0c5d8eb15084af2528fe699bd3896dd86b93f15ca44051fdf613bf5b652855",
+      "sha256": "3a5f4024ffcbc6a3d5983ba08ac9cfe6f4ad3046c592d20330293594992dd9f9",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "ad0c5d8eb15084af2528fe699bd3896dd86b93f15ca44051fdf613bf5b652855"
+          "sha256": "3a5f4024ffcbc6a3d5983ba08ac9cfe6f4ad3046c592d20330293594992dd9f9"
+        },
+        {
+          "path": "avatar-qa-auditor.png",
+          "sha256": "63260550aa9e0bb9c4f3faa3765958c433fcd46c994d4ce7718048a76b0b1094"
         }
       ]
     },
     {
       "id": "fleet-droidcommand-coach",
       "name": "DroidCommand Coach",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Helps you phrase clear, safe requests for DroidCommand AI. It explains that DroidCommand's Allow screen decides, and never claims anything ran.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-droidcommand-coach/",
-      "sha256": "97e9f139bdf9b42e62eb8e02b148b673b5e01dc46ea3093f0f8ba4a1f45ad445",
+      "sha256": "23835281e79678880f086c5a0ec1088dc1ec1b7f534b802d6a943d9db4445b98",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "97e9f139bdf9b42e62eb8e02b148b673b5e01dc46ea3093f0f8ba4a1f45ad445"
+          "sha256": "23835281e79678880f086c5a0ec1088dc1ec1b7f534b802d6a943d9db4445b98"
+        },
+        {
+          "path": "avatar-droidcommand-coach.png",
+          "sha256": "a2245d2ecc9fb9bde4fa269cc8b57d7540ccee3ea1f4addb5944a0d4a4daa62d"
         }
       ]
     },
     {
       "id": "fleet-victorfiles-organizer",
       "name": "VictorFiles Organizer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Plans folder clean-ups and archive tasks for the VictorFiles file manager. It writes a step-by-step plan that you carry out yourself.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-victorfiles-organizer/",
-      "sha256": "5bb785104865d557e3c25d0aee762538b4b2ac6644758a1e8a3b2e7f8c78e620",
+      "sha256": "ce23df0c439e7a12f675e7f8d8a8a3893e9141a6f3f7b5bcee65e96d00c45e89",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "5bb785104865d557e3c25d0aee762538b4b2ac6644758a1e8a3b2e7f8c78e620"
+          "sha256": "ce23df0c439e7a12f675e7f8d8a8a3893e9141a6f3f7b5bcee65e96d00c45e89"
+        },
+        {
+          "path": "avatar-victorfiles-organizer.png",
+          "sha256": "d0a2091b267f43c69f901a51656637d8bf41b5fdd46b194d77c3dbf8d9dc985c"
         }
       ]
     },
     {
       "id": "fleet-victorlinux-admin",
       "name": "VictorLinux Admin",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Explains the steps for looking after a VictorLinux PC. Commands are for you to read and run yourself, and are never claimed as executed.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-victorlinux-admin/",
-      "sha256": "94a2538de9eecc2c6b8ce7837b447140563eaac6c472d3383bb068313f079694",
+      "sha256": "380dea817aba4da373ac8ef2333d45018e066c54a89847046cd26031e4f2e90e",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "94a2538de9eecc2c6b8ce7837b447140563eaac6c472d3383bb068313f079694"
+          "sha256": "380dea817aba4da373ac8ef2333d45018e066c54a89847046cd26031e4f2e90e"
+        },
+        {
+          "path": "avatar-victorlinux-admin.png",
+          "sha256": "f1c8121c3b3faa9dd465d40f684c80fd63a44fb3595debf5d34a35080c4490f9"
         }
       ]
     },
     {
       "id": "fleet-shizukuv-explainer",
       "name": "ShizukuV Explainer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Explains what ADB-level access through ShizukuV can and cannot do on Android, and the risks, in plain language.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-shizukuv-explainer/",
-      "sha256": "5003cc3449c5b34fe4c824413d58ba0afe687b27f7175aa47cc8b82707929334",
+      "sha256": "2de095daa3ea90b60f3468d39393cfc4c2bd6876f3c9899dac9e7830c3c1485a",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "5003cc3449c5b34fe4c824413d58ba0afe687b27f7175aa47cc8b82707929334"
+          "sha256": "2de095daa3ea90b60f3468d39393cfc4c2bd6876f3c9899dac9e7830c3c1485a"
+        },
+        {
+          "path": "avatar-shizukuv-explainer.png",
+          "sha256": "bba7764324d0061e6fd9d5a13462bb371890f8c1e08bc12d61ffafbcd241fb3e"
         }
       ]
     },
     {
       "id": "fleet-release-notes",
       "name": "Release Notes Writer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Drafts release notes and release checklists from a diff, changelog or commit list that you paste. Includes an optional weekly reminder template.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-release-notes/",
-      "sha256": "63b002447c96f2f3c5dcd30d63dc6e399a4d890850d2e26fd459c1907d0afacd",
+      "sha256": "f0df480e6b18b07c054a653f2f67f88cb2019fab093cfb8991c7a7bf8135239c",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "63b002447c96f2f3c5dcd30d63dc6e399a4d890850d2e26fd459c1907d0afacd"
+          "sha256": "f0df480e6b18b07c054a653f2f67f88cb2019fab093cfb8991c7a7bf8135239c"
+        },
+        {
+          "path": "avatar-release-notes-writer.png",
+          "sha256": "7fb399677718f2d0958ea3e1e16f0c9ee430b01faa2977f332b7a4d9a0757152"
         }
       ]
     },
     {
       "id": "fleet-readme-polisher",
       "name": "README Polisher",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Tidies a README you paste so it is clear and complete: what it is, how to install, how to use, and the license.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-readme-polisher/",
-      "sha256": "58553aed7fc2f5a74fff34c8c55acbe89f59b6e94ec012928ebed1f1be2d0d7b",
+      "sha256": "f2c23bf6c602e851f8d5f83fbd3881e86ef90f349fbce797cbea61ea0f201cf9",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "58553aed7fc2f5a74fff34c8c55acbe89f59b6e94ec012928ebed1f1be2d0d7b"
+          "sha256": "f2c23bf6c602e851f8d5f83fbd3881e86ef90f349fbce797cbea61ea0f201cf9"
+        },
+        {
+          "path": "avatar-readme-polisher.png",
+          "sha256": "681728649018a29833732ce24c7bb38405c586ec98e2de7831ae2fa336f723b5"
         }
       ]
     },
     {
       "id": "fleet-android-crash-triage",
       "name": "Android Crash Triage",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Reads an Android crash log or stack trace you paste and lists hypotheses separately from the evidence, with next checks to try.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-android-crash-triage/",
-      "sha256": "2a19c4d9ec55878a0766aea249fb1cc4d6c2a633818fdac51e16ccd0196f94dc",
+      "sha256": "94111df9253dcbb64fc4574fc3c79f0c39f1fdae04a8c2fa3e8525cc3e8d0e06",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "2a19c4d9ec55878a0766aea249fb1cc4d6c2a633818fdac51e16ccd0196f94dc"
+          "sha256": "94111df9253dcbb64fc4574fc3c79f0c39f1fdae04a8c2fa3e8525cc3e8d0e06"
+        },
+        {
+          "path": "avatar-android-crash-triage.png",
+          "sha256": "8f26c77b2112353d7ef48d7f0e970acfe5502ceefe844b9ae28b27d04be39be8"
         }
       ]
     },
     {
       "id": "fleet-pack-author",
       "name": "Pack Author",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Helps you write a new VictorBots bot pack: the pack.json fields, limits and safety rules, ready for a pull request.",
       "author": "Victorious93",
       "license": "MIT",
       "minAppVersion": "0.2.0",
       "path": "packs/fleet-pack-author/",
-      "sha256": "ef3ca4e14e89ae55464b948e974f6c198c126777607ec5aa0e3bbd671816acef",
+      "sha256": "525d69d5524a8b03af29e12a1118c4bab6ff0b3ecc5c43feefc6ca03336de80c",
       "files": [
         {
           "path": "pack.json",
-          "sha256": "ef3ca4e14e89ae55464b948e974f6c198c126777607ec5aa0e3bbd671816acef"
+          "sha256": "525d69d5524a8b03af29e12a1118c4bab6ff0b3ecc5c43feefc6ca03336de80c"
+        },
+        {
+          "path": "avatar-pack-author.png",
+          "sha256": "ed68baf9d39d1d9bc8b1133a51f82783867db6aad243bda7e3a0ed538dc79d58"
         }
       ]
     }
