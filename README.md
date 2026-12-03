@@ -22,15 +22,15 @@ LICENSE                            # MIT
 
 | Id | Version | What it is |
 |---|---|---|
-| `qa-auditor-starter` | 1.0.0 | The built-in VictorBots QA Auditor starter bot, shipped as a sample pack. |
-| `fleet-droidcommand-coach` | 1.0.0 | Phrases clear, safe requests for DroidCommand AI; its Allow screen decides. |
-| `fleet-victorfiles-organizer` | 1.0.0 | Plans folder clean-ups and archives that you carry out in VictorFiles. |
-| `fleet-victorlinux-admin` | 1.0.0 | Explains VictorLinux PC admin steps; you read and run every command. |
-| `fleet-shizukuv-explainer` | 1.0.0 | Explains what ADB-level access through ShizukuV can and cannot do, and the risks. |
-| `fleet-release-notes` | 1.0.0 | Drafts release notes and checklists from a commit list you paste. Includes a weekly template, off until you apply it. |
-| `fleet-readme-polisher` | 1.0.0 | Tidies a README you paste into a clear, complete structure. |
-| `fleet-android-crash-triage` | 1.0.0 | Sorts a pasted crash log into evidence, hypotheses and next checks. |
-| `fleet-pack-author` | 1.0.0 | Helps you write a valid `pack.json` for a new pack. |
+| `qa-auditor-starter` | 1.0.1 | The built-in VictorBots QA Auditor starter bot, shipped as a sample pack. |
+| `fleet-droidcommand-coach` | 1.0.1 | Phrases clear, safe requests for DroidCommand AI; its Allow screen decides. |
+| `fleet-victorfiles-organizer` | 1.0.1 | Plans folder clean-ups and archives that you carry out in VictorFiles. |
+| `fleet-victorlinux-admin` | 1.0.1 | Explains VictorLinux PC admin steps; you read and run every command. |
+| `fleet-shizukuv-explainer` | 1.0.1 | Explains what ADB-level access through ShizukuV can and cannot do, and the risks. |
+| `fleet-release-notes` | 1.0.1 | Drafts release notes and checklists from a commit list you paste. Includes a weekly template, off until you apply it. |
+| `fleet-readme-polisher` | 1.0.1 | Tidies a README you paste into a clear, complete structure. |
+| `fleet-android-crash-triage` | 1.0.1 | Sorts a pasted crash log into evidence, hypotheses and next checks. |
+| `fleet-pack-author` | 1.0.1 | Helps you write a valid `pack.json` for a new pack. |
 
 Every bot here is a text-only helper. None of them can act on a phone or a PC, and none claims that something ran. All pack text was written for this repository; none is copied from elsewhere.
 

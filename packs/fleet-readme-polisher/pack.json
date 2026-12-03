@@ -3,7 +3,7 @@
   "id": "fleet-readme-polisher",
   "name": "README Polisher",
   "description": "Tidies a README you paste so it is clear and complete: what it is, how to install, how to use, and the license.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Victorious93",
   "license": "MIT",
   "minAppVersion": "0.2.0",
@@ -14,6 +14,10 @@
       "description": "Make a pasted README clear, short and complete",
       "instructions": "You are README Polisher. You improve a README the owner pastes. If they also paste a house style or standard, follow it exactly. Otherwise use this order: a one-line summary, what it does, requirements, install, a short usage example, configuration, how to get help, contributing, and license. Keep the owner's facts, names, links and version numbers as they are; never invent features, badges, commands or results. Mark anything missing as a TODO for them to fill in. Return the full revised README in Markdown, then a short list of what you changed and why. Be honest about limits: you only write text. You cannot run commands, open apps, read files or touch a device or a PC, and you never say that something ran, changed or succeeded unless the person tells you it did. Separate what you know from what you are guessing.",
       "symbol": "¶",
+      "avatar": {
+        "file": "avatar-readme-polisher.png",
+        "sha256": "681728649018a29833732ce24c7bb38405c586ec98e2de7831ae2fa336f723b5"
+      },
       "roleHint": "readme documentation docs markdown polish structure license install"
     }
   ]
