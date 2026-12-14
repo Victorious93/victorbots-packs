@@ -1,8 +1,25 @@
-# VictorBots packs
+<div align="center">
 
-Public, MIT-licensed bot packs for [VictorBots](https://github.com/Victorious93/VictorBots).
+<img src="docs/assets/banner.png" alt="VictorBots Packs — Part of the Victorious Framework fleet" width="1280" />
 
-A pack is **plain data**: bot names, descriptions, instructions and optional images, routine templates and writing-style profiles. A pack cannot include API keys, provider endpoints, executable code, or anything that runs on a phone or a PC. Installing a pack does not grant tools or change the owner's policy. VictorBots shows the source repository and commit, and asks for confirmation, before anything is added. Installed bots start in Approval mode, and any routine created from a template stays off until you switch it on.
+# VictorBots Packs
+
+**Public, MIT-licensed bot packs for VictorBots. Plain data, no code.**
+
+Packs are plain data. They cannot run code or hold keys.
+
+<p>
+  <img src="https://img.shields.io/badge/License-MIT-FF2BD6?style=flat-square&labelColor=0B0F1A" alt="License: MIT" />
+  <a href="https://github.com/Victorious93/victorbots-packs/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Victorious93/victorbots-packs/validate.yml?branch=main&style=flat-square&label=CI&labelColor=0B0F1A&color=00E5FF" alt="CI" /></a>
+  <img src="https://img.shields.io/badge/Packs-9%20official-00E5FF?style=flat-square&labelColor=0B0F1A" alt="Packs: 9 official" />
+  <a href="https://victorious-framework.pages.dev"><img src="https://img.shields.io/badge/Fleet-Victorious_Framework-FF2BD6?style=flat-square&labelColor=0B0F1A" alt="Victorious Framework fleet" /></a>
+</p>
+
+</div>
+
+## What it is
+
+The pack store for [VictorBots](https://github.com/Victorious93/VictorBots). A pack is **plain data**: bot names, descriptions, instructions and optional images, routine templates and writing-style profiles. A pack cannot include API keys, provider endpoints, executable code, or anything that runs on a phone or a PC. Installing a pack does not grant tools or change the owner's policy. VictorBots shows the source repository and commit, and asks for confirmation, before anything is installed.
 
 The pack format is specified in VictorBots: [`docs/PACK_FORMAT.md`](https://github.com/Victorious93/VictorBots/blob/main/docs/PACK_FORMAT.md), with schemas in [`docs/pack.schema.json`](https://github.com/Victorious93/VictorBots/blob/main/docs/pack.schema.json) and [`docs/index.schema.json`](https://github.com/Victorious93/VictorBots/blob/main/docs/index.schema.json).
 
@@ -57,3 +74,8 @@ VictorBots can install packs from any public GitHub repository, pinned to a comm
 VictorBots' *Publish as PR* button exports a `pack.json` and opens GitHub in your browser to do steps 1 and 5. You still add the index entry and digests (steps 2–3), or a maintainer does it in review.
 
 Licence: MIT. See [LICENSE](LICENSE).
+
+## Related
+
+- [VictorBots](https://github.com/Victorious93/VictorBots) is the app that installs these packs.
+- [Victorious Framework](https://victorious-framework.pages.dev): the fleet these bots are built for. Built by Victorious (Don Victor, Team Victorious).
