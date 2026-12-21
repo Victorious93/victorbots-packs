@@ -78,4 +78,4 @@ Licence: MIT. See [LICENSE](LICENSE).
 ## Related
 
 - [VictorBots](https://github.com/Victorious93/VictorBots) is the app that installs these packs.
-- [Victorious Framework](https://victorious-framework.pages.dev): the fleet these bots are built for. Built by Victorious (Don Victor, Team Victorious).
+- [Victorious Framework](https://victorious-framework.pages.dev): the fleet these bots are built for. Built by Victorious (Team Victorious).
