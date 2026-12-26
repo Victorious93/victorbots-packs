@@ -189,6 +189,151 @@
           "sha256": "ed68baf9d39d1d9bc8b1133a51f82783867db6aad243bda7e3a0ed538dc79d58"
         }
       ]
+    },
+    {
+      "id": "privacy-security-review",
+      "name": "Privacy & Security Review",
+      "version": "1.0.0",
+      "description": "Defensive reviewers for your own apps and devices: threat-model a design, audit a pasted Android manifest or permission list, and draft an incident checklist. Review and planning only; no exploit writing.",
+      "author": "Victorious93",
+      "license": "MIT",
+      "minAppVersion": "0.2.0",
+      "path": "packs/privacy-security-review/",
+      "sha256": "71ad4a89712abf3822644f54acb69557c7205e65623c40b3012eb3b1939c58e0",
+      "files": [
+        {
+          "path": "pack.json",
+          "sha256": "71ad4a89712abf3822644f54acb69557c7205e65623c40b3012eb3b1939c58e0"
+        },
+        {
+          "path": "avatar-threat-model-reviewer.png",
+          "sha256": "07cf84908185c9c75d205617b458e05ac983850d17fac3dc0e0db4c3cba51e15"
+        },
+        {
+          "path": "avatar-permission-auditor.png",
+          "sha256": "a031b19d2c4c910d3832e36aec7d9b42009cc5df863a316ae21c2632d186a4d4"
+        },
+        {
+          "path": "avatar-incident-checklist.png",
+          "sha256": "291444b8febdcd23fb253ebcef3f86c758e2d6120cfcf45af89c408afbeb63ee"
+        }
+      ]
+    },
+    {
+      "id": "study-deep-research",
+      "name": "Study & Deep Research",
+      "version": "1.0.0",
+      "description": "Learning helpers: a Socratic tutor that asks guiding questions, a distiller that turns a pasted paper or document into a clear summary, and a builder of flashcards and practice quizzes from your notes.",
+      "author": "Victorious93",
+      "license": "MIT",
+      "minAppVersion": "0.2.0",
+      "path": "packs/study-deep-research/",
+      "sha256": "9ba6cff5fa473e6b4af0c21da421c78de966b976784e89ab9516da02dd67048c",
+      "files": [
+        {
+          "path": "pack.json",
+          "sha256": "9ba6cff5fa473e6b4af0c21da421c78de966b976784e89ab9516da02dd67048c"
+        },
+        {
+          "path": "avatar-socratic-tutor.png",
+          "sha256": "132b2bce6c3128240ee2b651fce1f07aba9e877d348fe4cb499fcdb90c7f9dc8"
+        },
+        {
+          "path": "avatar-paper-distiller.png",
+          "sha256": "1438646166c2b29a9a66f147f1d6ad1feb87d673635a72107425ced3c3210536"
+        },
+        {
+          "path": "avatar-flashcard-builder.png",
+          "sha256": "4584d429709929959699f87506206f6f32670de96c17dbf16c90412c2f9a26ad"
+        }
+      ]
+    },
+    {
+      "id": "daily-planning-triage",
+      "name": "Daily Planning & Triage",
+      "version": "1.0.0",
+      "description": "Planning helpers: organize a morning brief from what you paste, compare options with a simple decision matrix, and pull action items and decisions out of meeting notes.",
+      "author": "Victorious93",
+      "license": "MIT",
+      "minAppVersion": "0.2.0",
+      "path": "packs/daily-planning-triage/",
+      "sha256": "4b64c4f0e564ccf240777f923829f11065324398a123741fd397b6f076b2b9d6",
+      "files": [
+        {
+          "path": "pack.json",
+          "sha256": "4b64c4f0e564ccf240777f923829f11065324398a123741fd397b6f076b2b9d6"
+        },
+        {
+          "path": "avatar-morning-brief.png",
+          "sha256": "6dd2e463e5273e023a17f629214ccf09122fe81e13821aa1e80abe29f2b70839"
+        },
+        {
+          "path": "avatar-decision-matrix.png",
+          "sha256": "424b4b1af6692de5c711f230f9652455537c70eb4f2d402e42e6c935866b1829"
+        },
+        {
+          "path": "avatar-meeting-follow-up.png",
+          "sha256": "e9c6be03e09f08024b7bfd1b5c037a033e31a80262283a152d257669324247e1"
+        }
+      ]
+    },
+    {
+      "id": "writing-editorial-desk",
+      "name": "Writing & Editorial Desk",
+      "version": "1.0.0",
+      "description": "Editors for drafts you paste: a technical editor for clarity and accuracy of docs, a plain-English rewriter that keeps your meaning, and a structure editor for flow, tone and consistency.",
+      "author": "Victorious93",
+      "license": "MIT",
+      "minAppVersion": "0.2.0",
+      "path": "packs/writing-editorial-desk/",
+      "sha256": "5ad12452fd89daeec52da394119032001b9a82030d76d5c0a54b9479a6c3a693",
+      "files": [
+        {
+          "path": "pack.json",
+          "sha256": "5ad12452fd89daeec52da394119032001b9a82030d76d5c0a54b9479a6c3a693"
+        },
+        {
+          "path": "avatar-technical-editor.png",
+          "sha256": "8387b1351cfd76a4607a2c0bad1259d21ea39c4806dc555a580292ceaf1122c6"
+        },
+        {
+          "path": "avatar-plain-english-rewriter.png",
+          "sha256": "c93cc9079a364d64bee930229aabfc1cf9a7f37baa27ca329019e98866e314fa"
+        },
+        {
+          "path": "avatar-structure-tone-editor.png",
+          "sha256": "0907d2ee05aa1bc2a9be6f462bfceacab645001e0dcd0e44f87dfdcb0ded611e"
+        }
+      ]
+    },
+    {
+      "id": "self-hosting-ops",
+      "name": "Linux & Self-Hosting Ops",
+      "version": "1.0.0",
+      "description": "Text helpers for home servers and self-hosted services: troubleshoot systemd and container problems from pasted output, plan backups and restore tests, and review shell scripts for safety.",
+      "author": "Victorious93",
+      "license": "MIT",
+      "minAppVersion": "0.2.0",
+      "path": "packs/self-hosting-ops/",
+      "sha256": "367df814296975bbdb846b9c60a6a73054cda1351338c446889b478b8a756c91",
+      "files": [
+        {
+          "path": "pack.json",
+          "sha256": "367df814296975bbdb846b9c60a6a73054cda1351338c446889b478b8a756c91"
+        },
+        {
+          "path": "avatar-service-troubleshooter.png",
+          "sha256": "87efd30b9f199fc2a23f87927024680e50313c06088ccf07300ae7870ed49000"
+        },
+        {
+          "path": "avatar-backup-restore-planner.png",
+          "sha256": "9c6e6463dae9ff4d0f5fe40a3abe2f3f72d060df1f4ab1e38d03233c5983c9c2"
+        },
+        {
+          "path": "avatar-shell-script-reviewer.png",
+          "sha256": "7fd54ef530d312c649c9dee4e86584e9e1f7557d1b50f10ca19175b49e713b60"
+        }
+      ]
     }
   ]
 }

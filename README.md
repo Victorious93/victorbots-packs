@@ -11,7 +11,7 @@ Packs are plain data. They cannot run code or hold keys.
 <p>
   <img src="https://img.shields.io/badge/License-MIT-FF2BD6?style=flat-square&labelColor=0B0F1A" alt="License: MIT" />
   <a href="https://github.com/Victorious93/victorbots-packs/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Victorious93/victorbots-packs/validate.yml?branch=main&style=flat-square&label=CI&labelColor=0B0F1A&color=00E5FF" alt="CI" /></a>
-  <img src="https://img.shields.io/badge/Packs-9%20official-00E5FF?style=flat-square&labelColor=0B0F1A" alt="Packs: 9 official" />
+  <img src="https://img.shields.io/badge/Packs-14%20official-00E5FF?style=flat-square&labelColor=0B0F1A" alt="Packs: 14 official" />
   <a href="https://victorious-framework.pages.dev"><img src="https://img.shields.io/badge/Fleet-Victorious_Framework-FF2BD6?style=flat-square&labelColor=0B0F1A" alt="Victorious Framework fleet" /></a>
 </p>
 
@@ -48,6 +48,11 @@ LICENSE                            # MIT
 | `fleet-readme-polisher` | 1.0.1 | Tidies a README you paste into a clear, complete structure. |
 | `fleet-android-crash-triage` | 1.0.1 | Sorts a pasted crash log into evidence, hypotheses and next checks. |
 | `fleet-pack-author` | 1.0.1 | Helps you write a valid `pack.json` for a new pack. |
+| `privacy-security-review` | 1.0.0 | Defensive reviewers: Threat Model Reviewer, Permission Auditor (pasted Android manifests and permission lists) and Incident Checklist Drafter. Review and planning only; no exploit writing. |
+| `study-deep-research` | 1.0.0 | Learning helpers: Socratic Tutor, Paper & Document Distiller and Flashcard & Quiz Builder. |
+| `daily-planning-triage` | 1.0.0 | Planning helpers: Morning Brief Organizer, Decision Matrix Helper and Meeting Follow-up Extractor. Includes an optional weekday morning template, off until you apply and turn it on. |
+| `writing-editorial-desk` | 1.0.0 | Editors for drafts you paste: Technical Editor, Plain-English Rewriter and Structure & Tone Editor. |
+| `self-hosting-ops` | 1.0.0 | Text helpers for home servers: Service Troubleshooter (systemd and containers), Backup & Restore Planner and Shell Script Reviewer. |
 
 Every bot here is a text-only helper. None of them can act on a phone or a PC, and none claims that something ran. All pack text was written for this repository; none is copied from elsewhere.
 
